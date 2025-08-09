@@ -1,0 +1,3 @@
+id => auto increment ---> kode tidak ditentukan
+      manual --> kode unik ditentukan -> no pelanggan -> id -> GN20220101003
+
